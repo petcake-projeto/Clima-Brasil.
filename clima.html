@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nome do aluno</title>
+<style>
+body {font-family: Arial, sans-serif; margin:0; background:#fff; color:#333;}
+header {background:#107fa5; color:white; padding:22px;}
+h1 {margin:0; font-weight:bold; text-shadow:2px 2px 3px #333;}
+h2 {color:#de701d; text-shadow:1px 1px 2px #aaa;}
+main {padding:16px;}
+.conteudo {display:flex; gap:12px; align-items:flex-start;}
+article {flex:1; background:#f1f1f1; border:2px dashed #2864a5; border-radius:14px; padding:18px;}
+.texto {column-count:2; column-gap:24px; text-align:justify; line-height:1.5;}
+h3 {font-weight:bold; color:#222;}
+nav {background:#ddd; padding:12px; width:105px;}
+nav a {display:block; margin:10px 0; color:#20578a;}
+svg {width:100%; height:auto; border-radius:10px;}
+@media(max-width:600px){.texto{column-count:1}.conteudo{display:block}}
+</style>
+</head>
+<body>
+<header><h1>Nome do aluno</h1></header>
+<main>
+<h2>O clima no Brasil</h2>
+<div class="conteudo">
+<article>
+<h3 id="clima">Características do clima brasileiro</h3>
+<div class="texto">
+<p>O Brasil é um país muito grande e possui diferentes tipos de clima. Em muitas regiões faz calor durante boa parte do ano, mas a quantidade de chuva e as temperaturas mudam de acordo com o lugar.</p>
+<p>Na região Norte, o clima equatorial apresenta calor e bastante chuva. Já em parte do Nordeste, o clima semiárido possui períodos de seca e pouca chuva.</p>
+<svg viewBox="0 0 300 130" role="img" aria-label="Ilustração de uma paisagem quente"><rect width="300" height="130" fill="#bde6fa"/><circle cx="235" cy="34" r="24" fill="#f9bd36"/><path d="M0 95 Q70 45 150 100 T300 88 V130 H0Z" fill="#79a95e"/><path d="M0 112 Q100 80 190 115 T300 105 V130 H0Z" fill="#50884c"/></svg>
+</div>
+<h3 id="regioes">Diferenças entre as regiões</h3>
+<div class="texto">
+<p>O clima tropical é comum na região Centro-Oeste e em outras partes do país. Geralmente apresenta uma época chuvosa e outra mais seca.</p>
+<p>No Sul, predomina o clima subtropical, com estações mais definidas e temperaturas mais baixas durante o inverno. Em alguns locais podem ocorrer geadas.</p>
+<svg viewBox="0 0 300 130" role="img" aria-label="Ilustração de chuva"><rect width="300" height="130" fill="#c6d7e5"/><g fill="#8298ad"><ellipse cx="120" cy="40" rx="65" ry="23"/><circle cx="150" cy="30" r="29"/><ellipse cx="190" cy="44" rx="52" ry="20"/></g><g stroke="#347eb4" stroke-width="3"><path d="M90 70l-8 18 M120 70l-8 18 M150 70l-8 18 M180 70l-8 18 M210 70l-8 18"/></g><path d="M0 110 Q100 85 200 110 T300 105 V130 H0Z" fill="#67966b"/></svg>
+</div>
+<h3 id="importancia">A importância do clima</h3>
+<p>O clima influencia a agricultura, a vegetação e a rotina das pessoas. Conhecer essas diferenças ajuda a entender melhor a natureza do nosso país.</p>
+</article>
+<nav><a href="#clima">Clima</a><a href="#regioes">Regiões</a><a href="#importancia">Importância</a></nav>
+</div>
+</main>
+</body>
+</html>
